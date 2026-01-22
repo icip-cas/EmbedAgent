@@ -1,0 +1,89 @@
+{"status": "fail", "msg": [0, 0, 1, 0, 0], "id": 0, "url": "https://wokwi.com/projects/424319990231867393"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 1, "url": "https://wokwi.com/projects/424099049601143809"}
+{"status": "fail", "msg": [1, 1, 0, 0], "id": 2, "url": "https://wokwi.com/projects/424099092249889793"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 3, "url": "https://wokwi.com/projects/424099132706075649"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 4, "url": "https://wokwi.com/projects/424099176387660801"}
+{"status": "fail", "msg": [1, 0, 0], "id": 5, "url": "https://wokwi.com/projects/424099215808879617"}
+{"status": "pass", "msg": [1, 1, 1], "id": 6, "url": "https://wokwi.com/projects/424099258946251777"}
+{"status": "fail", "msg": [0, 0, 1, 1, 1], "id": 7, "url": "https://wokwi.com/projects/424099301882298369"}
+{"status": "fail", "msg": [0, 0, 0], "id": 8, "url": "https://wokwi.com/projects/424099341699880961"}
+{"status": "fail", "msg": [1, 0, 0, 0], "id": 9, "url": "https://wokwi.com/projects/424099383198333953"}
+{"status": "fail", "msg": [0, 0, 0], "id": 11, "url": "https://wokwi.com/projects/424099471977076737"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 12, "url": "https://wokwi.com/projects/424099515705847809"}
+{"status": "fail", "msg": [0, 0, 0], "id": 14, "url": "https://wokwi.com/projects/424099608562502657"}
+{"status": "fail", "msg": [1, 0, 0], "id": 15, "url": "https://wokwi.com/projects/424099647893543937"}
+{"status": "fail", "msg": [1, 0, 0, 1], "id": 16, "url": "https://wokwi.com/projects/424099688824712193"}
+{"status": "pass", "msg": [1, 1, 1], "id": 17, "url": "https://wokwi.com/projects/424099730611517441"}
+{"status": "pass", "msg": [1, 1, 1], "id": 18, "url": "https://wokwi.com/projects/424099773344145409"}
+{"status": "pass", "msg": [1, 1, 1], "id": 19, "url": "https://wokwi.com/projects/424099812349080577"}
+{"status": "pass", "msg": [1, 1, 1], "id": 20, "url": "https://wokwi.com/projects/424099854599358465"}
+{"status": "pass", "msg": [1, 1, 1], "id": 23, "url": "https://wokwi.com/projects/424099996396208129"}
+{"status": "pass", "msg": [1, 1, 1], "id": 24, "url": "https://wokwi.com/projects/424100039321774081"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 25, "url": "https://wokwi.com/projects/424100083382942721"}
+{"status": "fail", "msg": [0, 0, 0, 0, 0], "id": 26, "url": "https://wokwi.com/projects/424100124050922497"}
+{"status": "pass", "msg": [1, 1, 1], "id": 29, "url": "https://wokwi.com/projects/424100250016379905"}
+{"status": "pass", "msg": [1, 1, 1, 1, 1], "id": 30, "url": "https://wokwi.com/projects/424100310318942209"}
+{"status": "fail", "msg": [0, 0, 0], "id": 32, "url": "https://wokwi.com/projects/424100407494687745"}
+{"status": "fail", "msg": [0, 0, 0], "id": 35, "url": "https://wokwi.com/projects/424100532165144577"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 36, "url": "https://wokwi.com/projects/424100575970470913"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 40, "url": "https://wokwi.com/projects/424100746692300801"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 41, "url": "https://wokwi.com/projects/424100788793678849"}
+{"status": "error", "msg": "free variable 'new_sevseg1_num' referenced before assignment in enclosing scope", "id": 43, "url": "https://wokwi.com/projects/424100869831838721"}
+{"status": "fail", "msg": [0, 0, 0], "id": 45, "url": "https://wokwi.com/projects/424100954460319745"}
+{"status": "pass", "msg": [1, 1, 1], "id": 46, "url": "https://wokwi.com/projects/424100996449502209"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 48, "url": "https://wokwi.com/projects/424101083034627073"}
+{"status": "fail", "msg": [1, 0, 0], "id": 49, "url": "https://wokwi.com/projects/424101125275469825"}
+{"status": "fail", "msg": [0, 1, 1, 1], "id": 50, "url": "https://wokwi.com/projects/424101167762727937"}
+{"status": "fail", "msg": [0, 0, 0, 1, 0], "id": 51, "url": "https://wokwi.com/projects/424101209610356737"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 52, "url": "https://wokwi.com/projects/424101249161603073"}
+{"status": "fail", "msg": [0, 0, 1, 0], "id": 53, "url": "https://wokwi.com/projects/424101291785184257"}
+{"status": "pass", "msg": [1, 1, 1], "id": 54, "url": "https://wokwi.com/projects/424101333840427009"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 55, "url": "https://wokwi.com/projects/424101378991069185"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 56, "url": "https://wokwi.com/projects/424101418282266625"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 58, "url": "https://wokwi.com/projects/424101507262339073"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 61, "url": "https://wokwi.com/projects/424101636123956225"}
+{"status": "pass", "msg": [1, 1, 1], "id": 64, "url": "https://wokwi.com/projects/424101760943310849"}
+{"status": "fail", "msg": [0, 0, 0], "id": 65, "url": "https://wokwi.com/projects/424101805741625345"}
+{"status": "fail", "msg": [0, 0, 0, 0, 0], "id": 66, "url": "https://wokwi.com/projects/424101845655681025"}
+{"status": "pass", "msg": [1, 1, 1, 1, 1], "id": 68, "url": "https://wokwi.com/projects/424101925801503745"}
+{"status": "fail", "msg": [0, 0, 0], "id": 72, "url": "https://wokwi.com/projects/424102098885774337"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 75, "url": "https://wokwi.com/projects/424102240750800897"}
+{"status": "fail", "msg": [0, 0, 0], "id": 77, "url": "https://wokwi.com/projects/424102326669042689"}
+{"status": "error", "msg": "unsupported operand type(s) for *: 'NoneType' and 'int'", "id": 79, "url": "https://wokwi.com/projects/424102411542890497"}
+{"status": "fail", "msg": [0, 0, 0], "id": 81, "url": "https://wokwi.com/projects/424102494520921089"}
+{"status": "fail", "msg": [1, 0, 0, 1], "id": 82, "url": "https://wokwi.com/projects/424102536811043841"}
+{"status": "fail", "msg": [1, 0, 0, 0], "id": 83, "url": "https://wokwi.com/projects/424102579714582529"}
+{"status": "pass", "msg": [1, 1, 1, 1, 1], "id": 84, "url": "https://wokwi.com/projects/424102622487055361"}
+{"status": "fail", "msg": [1, 0, 0, 0, 1], "id": 86, "url": "https://wokwi.com/projects/424102705174635521"}
+{"status": "fail", "msg": [1, 0, 0, 1], "id": 87, "url": "https://wokwi.com/projects/424102746114198529"}
+{"status": "fail", "msg": [0, 0, 0], "id": 88, "url": "https://wokwi.com/projects/424102791104406529"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 89, "url": "https://wokwi.com/projects/424102833794038785"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 90, "url": "https://wokwi.com/projects/424102874766102529"}
+{"status": "fail", "msg": [0, 0, 0], "id": 91, "url": "https://wokwi.com/projects/424102917320470529"}
+{"status": "pass", "msg": [1, 1, 1], "id": 92, "url": "https://wokwi.com/projects/424102960426386433"}
+{"status": "fail", "msg": [0, 0, 1], "id": 94, "url": "https://wokwi.com/projects/424103046133851137"}
+{"status": "fail", "msg": [0, 0, 0, 0, 0], "id": 95, "url": "https://wokwi.com/projects/424103083926632449"}
+{"status": "pass", "msg": [1, 1, 1, 1, 1], "id": 96, "url": "https://wokwi.com/projects/424103125275138049"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 97, "url": "https://wokwi.com/projects/424103165409389569"}
+{"status": "pass", "msg": [1, 1, 1], "id": 99, "url": "https://wokwi.com/projects/424103247897734145"}
+{"status": "fail", "msg": [1, 0, 0, 1], "id": 100, "url": "https://wokwi.com/projects/424103291456636929"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 101, "url": "https://wokwi.com/projects/424103334387444737"}
+{"status": "fail", "msg": [0, 0, 0, 0, 0], "id": 102, "url": "https://wokwi.com/projects/424103377155722241"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 104, "url": "https://wokwi.com/projects/424103470125630465"}
+{"status": "fail", "msg": [0, 0, 1, 0, 0], "id": 108, "url": "https://wokwi.com/projects/424103639500045313"}
+{"status": "fail", "msg": [1, 0, 1], "id": 109, "url": "https://wokwi.com/projects/424103680581168129"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 110, "url": "https://wokwi.com/projects/424103723370414081"}
+{"status": "fail", "msg": [0, 1, 0], "id": 111, "url": "https://wokwi.com/projects/424103765191827457"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 112, "url": "https://wokwi.com/projects/424103806771020801"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 113, "url": "https://wokwi.com/projects/424103848163562497"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 114, "url": "https://wokwi.com/projects/424103890504020993"}
+{"status": "fail", "msg": [0, 0, 0, 0], "id": 116, "url": "https://wokwi.com/projects/424103975634776065"}
+{"status": "fail", "msg": [1, 0, 0, 0, 1], "id": 117, "url": "https://wokwi.com/projects/424104016365668353"}
+{"status": "pass", "msg": [1, 1, 1], "id": 118, "url": "https://wokwi.com/projects/424104056186400769"}
+{"status": "fail", "msg": [1, 1, 0], "id": 119, "url": "https://wokwi.com/projects/424104103223436289"}
+{"status": "fail", "msg": [1, 1, 0, 1], "id": 120, "url": "https://wokwi.com/projects/424104147420922881"}
+{"status": "pass", "msg": [1, 1, 1, 1], "id": 121, "url": "https://wokwi.com/projects/424104189562156033"}
+{"status": "fail", "msg": [1, 0, 0, 0], "id": 122, "url": "https://wokwi.com/projects/424104234193756161"}
+{"status": "fail", "msg": [1, 0, 0, 0], "id": 123, "url": "https://wokwi.com/projects/424104276070745089"}
+{"status": "fail", "msg": [0, 0, 0], "id": 124, "url": "https://wokwi.com/projects/424104318845317121"}
+{"status": "fail", "msg": [0, 0, 0, 0, 0], "id": 125, "url": "https://wokwi.com/projects/424104359673730049"}
